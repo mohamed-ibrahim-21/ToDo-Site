@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <!-- Site Icon -->
+    <link rel="shortcut icon" type="x-icon" href="icon.png">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/mastert.css">
+    <!-- CSS File -->
+    
+    <!-- Font File -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <!-- Font File -->
+</head>
+<body>
+    <header id="main-header">
+        <img class="eren" src="eren.gif" alt="">
+        <img class="micsa" src="micsa.gif" alt="">
+        <div class="container">
+            <h1>Today</h1>
+
+            <form action="" id="todo-form">
+                <input type="text" name="task-name" placeholder="Write Your Task">
+                <button type="submit">Add Task</button>
+            </form>
+        </div>
+    </header>
+
+    <section>
+        <div class="container" id="main-content">
+            <ul class="stat">
+                <li>
+                    <span>Remaining</span>
+                    <span id="remaining-tasks">0</span>
+                </li>
+                <li>
+                    <span>Completed</span>
+                    <span id="completed-tasks">0</span>
+                </li>
+                <li>
+                    <span>Total</span>
+                    <span id="total-tasks">0</span>
+                </li>
+            </ul>
+            
+            <ul class="todos">
+                <!-- <li>
+                    <div>
+                        <input type="checkbox" name="tasks" id="1">
+                        <span contenteditable="">Task 1</span>
+                    </div> 
+                    <button title="Remove task" class="remove-task"><i class="fa-solid fa-xmark"></i></button>
+                </li>
+
+                <li class="complete">
+                    <div>
+                        <input type="checkbox" name="tasks" id="2" checked>
+                        <span>Task 1</span>
+                    </div> 
+                    <button title="Remove task" class="remove-task"><i class="fa-solid fa-xmark"></i></button>
+                </li> -->
+            </ul>
+        </div>
+    </section>
+
+    <!-- <footer>
+        <div class="container">
+            <p>Made With My All Evil By Evil Deal</p>
+        </div>
+    </footer> -->
+    <!-- JS File -->
+    <script src="js/main.js"></script>
+    <!-- JS File -->
+</body>
+</html>

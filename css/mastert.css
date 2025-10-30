@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: #E8F3F9;
+    min-height: 100vh;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+.container {
+    padding: 0px 15px 0px 15px;
+    margin: auto;
+}
+/* Start Header */
+#main-header{
+    background-color: #051B24;
+    padding: 50px;
+}
+#main-header .eren {
+    position: absolute;
+    width: 130px;
+    top: 0;
+    left: 20px;
+}
+#main-header .micsa{
+    position: absolute;
+    width: 150px;
+    top: 0;
+    right: 20px;
+} 
+#main-header .container h1 {
+    margin: 0 0 30px;
+    color: white;
+}
+#main-header .container form {
+    display: flex;
+}
+#main-header .container form input {
+    background-color: #072A36;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    width: 80%;
+    margin-right: 10px;
+    color: white;
+}
+#main-header .container form input:focus::placeholder {
+    opacity: 0;
+    transition: 0.3s;
+}
+#main-header .container button {
+    color: white;
+    background-color: #FF8D42;
+    border: none;
+    padding: 20px;
+    border-radius: 10px;
+    width: 20%;
+    cursor: pointer;
+}
+#main-header .container button:hover {
+    transition: 0.3s;
+    opacity: 0.5;
+}
+@media (max-width: 575px) {
+    #main-header{
+        padding: 30px;
+    }
+    #main-header .container form {
+        display: block;
+    }
+    #main-header .container form input {
+        margin-bottom: 20px;
+        width: 100%;
+    }
+    #main-header .container button{
+        width: 100%;
+    }
+    
+}
+
+@media (max-width: 1119px){
+    #main-header img {
+        display: none;
+    }
+}
+/* End Header */
+
+
+
+/* Start section stat */
+section .container .stat{
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+section .container .stat li {
+    display: flex;
+    margin-right: 20px;
+    color: white;
+    background-color: #051B24;
+    border-radius: 5px;
+    overflow: hidden;
+}
+section .container .stat li span:first-child {
+    padding: 5px;
+}
+section .container .stat li span:last-child {
+    padding: 5px;
+    background-color: #1E8AB8;
+}
+@media (max-width: 575px) {
+    section .container .stat{
+        font-size: 13px;
+    }
+}
+/* End section stat */
+
+
+/* Start section todo */
+.todos {
+    margin-bottom: 50px;
+}
+.todos li {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.todos li div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.todos li.complete{
+    background-color: #c4e3ee;
+    text-decoration: line-through;
+    color: #eee;
+}
+
+.todos input[type = 'checkbox']{
+    cursor: pointer;
+    appearance: none;
+    background-color: transparent;
+    margin: 0;
+    width: 20px;
+    height: 20px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.todos input[type = 'checkbox']::before{
+    font-family: var(--fa-style-family-classic);
+    content: "\f00c";
+    font-weight: 900;
+    font-size: 12px;
+    color: white;
+    transform: scale(0);
+    transition: all 0.3s ease-in-out;
+}   
+.todos input[type = 'checkbox']:checked {
+    background-color: #71B2CE;
+    border-color: #71B2CE;
+}
+.todos input[type = 'checkbox']:checked::before {
+    opacity: 0.5;
+    transform: scale(1);
+}
+
+.todos li button{
+    background: none;
+    border: 0;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.todos li button:hover{
+    opacity: 0.5;
+}
+.todos li span {
+    padding: 2px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.todos li span:focus {
+    background-color: #c4e3ee;
+    outline: none;
+}
+.todos li span:hover {
+    background-color: #c4e3ee;
+}
+/* End section todo */
+
+
+/* Start Footer */
+footer {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    padding: 20px;
+    background-color: #051B24;
+}
+footer p {
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+/* End Footer */
+
+/* Start Grid System */
+@media (min-width: 576px) {
+    .container {
+        max-width: 540px;
+    }
+}
+@media (min-width: 768px) {
+    .container {
+        max-width: 720px;
+    }
+}
+@media (min-width: 992) {
+    .container {
+        max-width: 960px;
+    }
+}
+@media (min-width: 1200px) {
+    .container {
+        max-width: 900px;
+    }
+}
+/* End Grid System */
